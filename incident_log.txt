@@ -1,0 +1,6 @@
+[ALARM TRIGGERED] Defensive firewalls activated!
+[ALARM TRIGGERED] Defensive firewalls activated!
+[CRITICAL FAILURE] {server_name} went dark!
+[CRITICAL FAILURE] {server_name} went dark!
+[CRITICAL FAILURE] Database_core went dark!
+[CRITICAL FAILURE] Authorize_server_02 went dark!
