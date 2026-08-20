@@ -1,4 +1,4 @@
-#list of dictionaries with networks name and network's satus
+x#list of dictionaries with networks name and network's satus
 system_list = [
 	{"name": "main_room_network", "status": "safe"},
 	{"name": "server_room_network", "status": "safe"},
